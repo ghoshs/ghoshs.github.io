@@ -103,7 +103,7 @@ author:
   name             : "Shrestha Ghosh"
   avatar           : "/images/bio-image_3.jpg" # path of avatar image, e.g. "/assets/images/bio-photo.jpg"
   bio              : 
-  location         : "Germany"
+  # location         : "India"
   googlescholar    : "https://scholar.google.com/citations?user=_u9XlV0AAAAJ&hl=en"
   home             :  # null (default), "absolute or relative url to link to author home"
   github           : "ghoshs"
